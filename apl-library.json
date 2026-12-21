@@ -1,0 +1,20 @@
+{
+  "name": "freezerclient",
+  "package": "python-freezerclient",
+  "version": "1.0.0",
+  "title": "مكتبة freezerclient للغة APL",
+  "description": "مكتبة freezerclient للغة APL. كلمات عربية للغة APL تلف حزمة freezerclient.",
+  "entry": "freezerclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-freezerclient"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "freezerclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-freezerclient"
+}
