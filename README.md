@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة freezerclient للغة APL
 
 مكتبة freezerclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `freezerclient`.
